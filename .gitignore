@@ -1,0 +1,11 @@
+# Virtual Environments
+myenv/
+venv/
+env/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Environment Variables (Keep secrets safe!)
+.env
